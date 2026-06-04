@@ -1,0 +1,378 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+ background: #111318;
+ height: 100%;
+ cursor: url(cur.png) 16 16,auto;
+ overflow-x: hidden;
+ 
+}
+
+nav{
+    width: 1240px;
+    height: 60px;
+    background-color: black; 
+    position: fixed; 
+    margin: 20px;
+    left: -10px;
+    border-radius: 40px;
+    border: 0.5px solid aqua;
+    z-index: 1;
+
+}
+.na{
+    color: aqua;
+    text-decoration: none;
+    margin: 20px;
+    float: right;
+    margin-right: 50px;
+    font-size: 19px;
+}
+.na:hover{
+    transition: transform 0.2s ease-in-out;
+transform: scale(1.1);
+
+}
+.container{
+    width: 100%;
+    height: 100%;
+    margin-left: 100px;
+    margin-right: 100px;
+    position: relative;
+}
+.ranked{
+    width: 300px;
+    height: 450px;
+    position: absolute;
+    top: 150px;
+    left: 20px;
+    background-image: url(../images/ranked.jpg.png);
+    background-size: cover;
+    border-radius: 50px;
+}
+.rules{
+    background:#1e293b;
+    color:white;
+    padding:20px;
+    position: absolute;
+    top: 200px;
+    left: 450px;
+    border-radius:10px;
+    width:600px;
+    margin:30px auto;
+    font-size: 24px;
+}
+.rules ul{
+    text-align:left;
+    padding-left: 20px;
+}
+.rules li{
+    margin:8px ;
+}
+.selectnav{
+    height: 30px;
+    width: 1000px;
+    position: absolute;
+    top: 700px;
+    padding: 10px 0px 10px 70px;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    border-radius: 50px;
+    float: right;
+    font-size: 24px;
+    border: 2px solid aqua;
+}
+a{
+    text-decoration: none;
+    color: aqua;
+}
+img{
+    height: 50px;
+    width: 50px;
+    position: absolute;
+}
+.choose{
+    display: grid;
+    grid-template-columns:repeat(1 , 1fr);
+    gap: 50px;
+    position: relative;
+    top: 800px;
+
+}
+.c1{
+    height: 60px;
+    width: 900px;
+    border: 2px solid aqua;
+    position: sticky;
+    top: 120px;
+    margin-left: 90px;
+    border-radius:5px 50px;
+}
+.gd{
+    width: 800px;
+    height: 59px;
+    border-radius:5px 50px 5px 50px;
+    position: absolute;
+    left: 100px;
+    background-color: rgb(101, 159, 234);
+    cursor: pointer;
+}
+.c2{
+    height: 60px;
+    width: 900px;
+    border: 2px solid aqua;
+    position: sticky;
+    top: 120px;
+    margin-left: 90px;
+    border-radius: 5px 50px;
+}.c3{
+    height: 60px;
+    width: 900px;
+    border: 2px solid aqua;
+    position: sticky;
+    top: 120px;
+    border-radius: 5px 50px;
+    margin-left: 90px;
+}.c4{
+    height: 60px;
+    width: 900px;
+    border: 2px solid aqua;
+    position: sticky;
+    top: 120px;
+    border-radius: 5px 50px;
+    margin-left: 90px;
+}.c5{
+    height: 60px;
+    width: 900px;
+    border: 2px solid aqua;
+    position: sticky;
+    top: 120px;
+    border-radius: 5px 50px;
+    margin-left: 90px;
+}
+.c6{
+    height: 60px;
+    width: 900px;
+    border: 2px solid aqua;
+    position: sticky;
+    top: 120px;
+    border-radius: 5px 50px;
+    margin-left: 90px;
+}
+.c7{
+    height: 60px;
+    width: 900px;
+    border: 2px solid aqua;
+    position: sticky;
+    top: 120px;
+    border-radius: 5px 50px;
+    margin-left: 90px;
+}.c8{
+    height: 60px;
+    width: 900px;
+    border: 2px solid aqua;
+    position: sticky;
+    top: 120px;
+    border-radius: 5px 50px;
+    margin-left: 90px;
+}.c9{
+    height: 60px;
+    width: 900px;
+    border: 2px solid aqua;
+    position: sticky;
+    top: 120px;
+    border-radius: 5px 50px;
+    margin-left: 90px;
+}.c10{
+    height: 60px;
+    width: 900px;
+    border: 2px solid aqua;
+    position: sticky;
+    top: 120px;
+    border-radius: 5px 50px;
+    margin-left: 90px;
+}
+footer{
+    width: 1000px;
+    height: 270px;
+    background-color: #1e293b;
+    color: white;
+    position: absolute;
+    top: 1500px;
+    left: 30px;
+    border-radius: 10px;
+    padding: 20px;
+    word-spacing: 10px;
+    animation: scal both;
+    animation-timeline: view(100% 20%);
+}
+@keyframes scal{
+    from{
+        opacity: 0;
+        scale: 0.5;
+    }
+    to{
+        opacity: 1;
+        scale: 1;
+    }
+}
+.anim{
+animation: fadein linear both;
+    animation-timeline: view(100% 20%);
+}
+@keyframes fadein{
+    from{
+        opacity: 0;
+        transform: translateX(-1200px);
+        }
+    to{
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+.shape1{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    position: fixed;
+    top: 200px;
+    left: 30px;
+    filter: blur(5px);
+    background-color: rgb(209, 202, 193);
+    animation: bright 2s ease-in-out infinite;
+    z-index: -1;
+}
+@keyframes bright{
+    5%{
+        filter: blur(3px);
+        background-color: white;
+    }
+}
+.shape2{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    position: fixed;
+    top: 400px;
+    left: 300px;
+    filter: blur(5px);
+    background-color: rgb(209, 202, 193);
+    animation: bright2 2s ease-in-out infinite;
+    z-index: -1;
+}
+@keyframes bright2{
+    10%{
+        filter: blur(3px);
+        background-color: white;
+    }
+}
+.shape3{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    position: fixed;
+    top: 600px;
+    left: 200px;
+    filter: blur(5px);
+    background-color: rgb(209, 202, 193);
+    animation: bright3 2s ease-in-out infinite;
+    z-index: -1;
+}
+@keyframes bright3{
+    20%{
+        filter: blur(3px);
+        background-color: white;
+    }
+}
+.shape4{
+    width: 10px;
+    height: 10px;
+   border-radius: 50%;
+    position: fixed;
+    top: 200px;
+    left: 900px;
+    filter: blur(5px);
+    background-color: rgb(209, 202, 193);
+    animation: bright4 2s ease-in-out infinite;
+    z-index: -1;
+}
+@keyframes bright4{
+    30%{
+        filter: blur(3px);
+        background-color: white;
+    }
+}
+.shape5{
+    width: 10px;
+    height: 10px;
+   border-radius: 50%;
+    position: fixed;
+    top: 100px;
+    left: 400px;
+    filter: blur(5px);
+    background-color: rgb(209, 202, 193);
+    animation: bright5 2s ease-in-out infinite;
+    z-index: -1;
+}
+@keyframes bright5{
+    40%{
+        filter: blur(3px);
+        background-color: white;
+    }
+}
+.shape6{
+    width: 10px;
+    height: 10px;
+   border-radius: 50%;
+    position: fixed;
+    top: 400px;
+    left: 700px;
+    filter: blur(5px);
+    background-color: rgb(209, 202, 193);
+    animation: bright6 2s ease-in-out infinite;
+    z-index: -1;
+}
+@keyframes bright6{
+    50%{
+        filter: blur(3px);
+        background-color: white;
+    }
+}
+.shape7{
+    width: 10px;
+    height: 10px;
+   border-radius: 50%;
+    position: fixed;
+    top: 500px;
+    left: 1100px;
+    filter: blur(5px);
+    background-color: rgb(209, 202, 193);
+    animation: bright7 2s ease-in-out infinite;
+    z-index: -1;
+}
+@keyframes bright7{
+    60%{
+        filter: blur(3px);
+        background-color: white;
+    }
+}
+.shape8{
+    width: 10px;
+    height: 10px;
+   border-radius: 50%;
+    position: fixed;
+    top: 300px;
+    left: 1200px;
+    filter: blur(5px);
+    background-color: rgb(209, 202, 193);
+    animation: bright8 2s ease-in-out infinite;
+    z-index: -1;
+}
+@keyframes bright8{
+    70%{
+        filter: blur(3px);
+        background-color: white;
+    }
+}

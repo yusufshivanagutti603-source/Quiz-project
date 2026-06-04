@@ -1,0 +1,368 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+text-align:center;
+color:white;
+ background: #111318;
+}
+
+h1{
+font-size:40px;
+padding:20px;
+letter-spacing:3px;
+background: transparent;
+border-radius: 10px;
+position: relative;
+left: 150px;
+width: 1000px;
+color:white;
+animation:Glow 2s infinite alternate;
+}
+
+@keyframes Glow{
+from{
+    box-shadow:0 0 10px #78dfe4;
+}
+to{
+    box-shadow:0 0 30px #d2e0eb;
+}
+}
+input{
+margin-top:55px;
+padding:12px;
+width:230px;
+border-radius:10px;
+font-size:16px;
+transition:0.3s;
+background: white;
+color: rgb(9, 8, 8);
+}
+
+input:hover{
+transform:scale(1.05);
+box-shadow:0 0 15px #62d1ef;
+}
+
+button{
+    position: relative;
+    padding: 12px 30px;
+    margin-left: 20px;
+    font-size: 16px;
+    border: 2px solid #ff4d4d;
+    background: transparent;
+    color: #ff4d4d;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: color 0.4s ease;
+}
+
+
+button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 0%;
+    height: 100%;
+    background: #ff4d4d;
+    z-index: -1;
+    transition: width 0.4s ease;
+}
+button:hover::before {
+    width: 100%;
+    left: 0;
+}
+
+button:hover{
+    color: white;
+transform:scale(1.05);
+box-shadow:0 0 15px #ff5e62;
+} 
+button.correct {
+    background-color: green !important;
+    color: white !important;
+}
+
+
+button.wrong {
+    background-color: red !important;
+    color: white !important;
+}
+button.correct::before,
+button.wrong::before {
+    display: none;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+.quiz-info{
+display:grid;
+justify-content:center;
+align-items:center;
+grid-template-columns: repeat(3,1fr);
+gap:100px;
+margin-top:20px;
+margin-left: 250px;
+width: 800px;
+}
+
+.quiz-info h3{
+padding:10px ;
+border-radius:10px;
+background:rgba(201, 199, 199, 0.1);
+backdrop-filter:blur(6px);
+animation:move 2s infinite;
+}
+@keyframes move{
+0%{
+    transform:scale(1);
+}
+50%{
+    transform:scale(1.05);
+}
+100%{
+    transform:scale(1);
+}
+}
+
+#question{
+font-size:26px;
+margin-top:30px;
+padding:20px;
+animation:questionSlide 0.6s ease;
+}
+
+@keyframes questionSlide{
+from{
+opacity:0;
+transform:translateY(-20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+#options button{
+width:260px;
+margin:12px auto;
+padding:14px;
+border-radius:10px;
+font-size:16px;
+background:transparent;
+color:red;
+transition:0.3s;
+}
+
+#options button:hover{
+transform:translateX(8px) scale(1.05);
+box-shadow:0 0 15px #ff5e62;
+color: white;
+}
+
+#result{
+font-size:26px;
+margin-top:20px;
+color:#00ffcc;
+animation:fadeResult 1s ease;
+}
+
+@keyframes fadeResult{
+from{
+    opacity:0;
+}
+to{
+    opacity:1;
+}
+}
+
+table{
+margin:30px auto;
+width:50%;
+position: absolute;
+top: 750px;
+left: 330px;
+backdrop-filter:blur(8px);
+border-radius:10px;
+
+}
+
+th{
+padding:20px;
+background:linear-gradient(90deg,#00f2fe,#4facfe);
+color:black;
+font-size:18px;
+}
+tr{
+    height: 50px;
+}
+tr:hover{
+background:rgba(255,255,255,0.15);
+transform:scale(1.02);
+transition:0.3s;
+}
+
+.fade{
+animation:fadeEffect 0.5s ease-in-out;
+}
+
+@keyframes fadeEffect{
+from{
+opacity:0;
+transform:translateY(10px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+.shape1{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    position: fixed;
+    top: 200px;
+    left: 30px;
+    filter: blur(5px);
+    background-color: rgb(209, 202, 193);
+    animation: bright 2s ease-in-out infinite;
+    z-index: -1;
+}
+@keyframes bright{
+    5%{
+        filter: blur(3px);
+        background-color: white;
+    }
+}
+.shape2{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    position: fixed;
+    top: 400px;
+    left: 300px;
+    filter: blur(5px);
+    background-color: rgb(209, 202, 193);
+    animation: bright2 2s ease-in-out infinite;
+    z-index: -1;
+}
+@keyframes bright2{
+    10%{
+        filter: blur(3px);
+        background-color: white;
+    }
+}
+.shape3{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    position: fixed;
+    top: 600px;
+    left: 200px;
+    filter: blur(5px);
+    background-color: rgb(209, 202, 193);
+    animation: bright3 2s ease-in-out infinite;
+    z-index: -1;
+}
+@keyframes bright3{
+    20%{
+        filter: blur(3px);
+        background-color: white;
+    }
+}
+.shape4{
+    width: 10px;
+    height: 10px;
+   border-radius: 50%;
+    position: fixed;
+    top: 200px;
+    left: 900px;
+    filter: blur(5px);
+    background-color: rgb(209, 202, 193);
+    animation: bright4 2s ease-in-out infinite;
+    z-index: -1;
+}
+@keyframes bright4{
+    30%{
+        filter: blur(3px);
+        background-color: white;
+    }
+}
+.shape5{
+    width: 10px;
+    height: 10px;
+   border-radius: 50%;
+    position: fixed;
+    top: 100px;
+    left: 400px;
+    filter: blur(5px);
+    background-color: rgb(209, 202, 193);
+    animation: bright5 2s ease-in-out infinite;
+    z-index: -1;
+}
+@keyframes bright5{
+    40%{
+        filter: blur(3px);
+        background-color: white;
+    }
+}
+.shape6{
+    width: 10px;
+    height: 10px;
+   border-radius: 50%;
+    position: fixed;
+    top: 400px;
+    left: 700px;
+    filter: blur(5px);
+    background-color: rgb(209, 202, 193);
+    animation: bright6 2s ease-in-out infinite;
+    z-index: -1;
+}
+@keyframes bright6{
+    50%{
+        filter: blur(3px);
+        background-color: white;
+    }
+}
+.shape7{
+    width: 10px;
+    height: 10px;
+   border-radius: 50%;
+    position: fixed;
+    top: 500px;
+    left: 1100px;
+    filter: blur(5px);
+    background-color: rgb(209, 202, 193);
+    animation: bright7 2s ease-in-out infinite;
+    z-index: -1;
+}
+@keyframes bright7{
+    60%{
+        filter: blur(3px);
+        background-color: white;
+    }
+}
+.shape8{
+    width: 10px;
+    height: 10px;
+   border-radius: 50%;
+    position: fixed;
+    top: 300px;
+    left: 1200px;
+    filter: blur(5px);
+    background-color: rgb(209, 202, 193);
+    animation: bright8 2s ease-in-out infinite;
+    z-index: -1;
+}
+@keyframes bright8{
+    70%{
+        filter: blur(3px);
+        background-color: white;
+    }
+}
